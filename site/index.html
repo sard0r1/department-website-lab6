@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кафедра компьютерных наук</title>
+  <meta name="description" content="Учебный сайт кафедры компьютерных наук и технологий ИИ: направления, проектная работа и контакты.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <header class="site band">
+    <a class="logo" href="index.html">Кафедра КН и ИИ</a>
+    <nav aria-label="Разделы">
+      <a href="#programs">Направления</a>
+      <a href="#process">Проекты</a>
+      <a href="#contacts">Контакты</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero band">
+      <div>
+        <h1>Кафедра компьютерных наук и технологий ИИ</h1>
+        <p>Учим писать программы, работать с данными и доводить проект до пользователя.</p>
+        <p class="actions"><a class="btn" href="#programs">Выбрать направление</a> <a class="link" href="dashboard.html">Состояние проекта</a></p>
+      </div>
+      <svg viewBox="0 0 620 460" role="img" aria-label="Схема в стиле карты метро: линия main и ветка изменения, которая проходит Issue, commit, Pull Request и Review, а затем возвращается в main">
+        <g fill="none" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+          <path stroke="#1b6b5d" d="M20 60h180q40 0 66 28l150 160q26 28 66 28h118"/>
+          <path stroke="#e6f5c8" d="M20 330h580"/>
+          <path stroke="#ff6f59" d="M110 330c50 0 50-170 110-170h210c60 0 60 170 110 170"/>
+        </g>
+        <g fill="#00463c" stroke="#fff" stroke-width="7">
+          <circle cx="110" cy="330" r="16"/><circle cx="220" cy="160" r="13"/><circle cx="325" cy="160" r="13"/><circle cx="430" cy="160" r="13"/><circle cx="540" cy="330" r="16"/>
+        </g>
+        <g fill="#fff" font-size="21" font-weight="600" text-anchor="middle">
+          <text x="110" y="384">Issue</text><text x="214" y="126">commit</text><text x="325" y="126">Pull Request</text><text x="446" y="126">Review</text><text x="540" y="384">Релиз</text>
+        </g>
+        <text x="325" y="384" fill="#e6f5c8" font-size="21" font-weight="600" text-anchor="middle">main</text>
+      </svg>
+    </section>
+
+    <section class="band" id="programs" aria-labelledby="programs-title">
+      <h2 id="programs-title">Направления подготовки</h2>
+      <ul class="cards">
+        <li><h3>Компьютерные науки</h3><p>Алгоритмы, структуры данных, операционные системы и сети.</p><span>Бакалавриат, 4 года</span></li>
+        <li><h3>Искусственный интеллект</h3><p>Машинное обучение, обработка языка и компьютерное зрение.</p><span>Бакалавриат, 4 года</span></li>
+        <li><h3>Анализ данных</h3><p>Статистика, хранилища данных и исследовательские проекты.</p><span>Магистратура, 2 года</span></li>
+      </ul>
+    </section>
+
+    <section class="band tint" id="process" aria-labelledby="process-title">
+      <h2 id="process-title">Как студенты ведут проект</h2>
+      <ol class="steps">
+        <li><b>Задача</b>Issue с пользовательской ценностью и критериями приёмки.</li>
+        <li><b>Ветка</b>Изменение делается отдельно от main.</li>
+        <li><b>Проверка</b>Автотесты и Review другого участника.</li>
+        <li><b>Релиз</b>После слияния сайт обновляется сам.</li>
+      </ol>
+      <p><a href="dashboard.html">Посмотреть показатели проекта на dashboard</a></p>
+    </section>
+
+    <section class="band" id="contacts" aria-labelledby="contacts-title">
+      <h2 id="contacts-title">Контакты</h2>
+      <address>
+        г. Ургенч, кафедра компьютерных наук и технологий ИИ<br>
+        <a href="mailto:cs-ai@example.com">cs-ai@example.com</a>
+      </address>
+    </section>
+  </main>
+
+  <footer class="band">Учебный проект по дисциплине «Управление проектами», лабораторная работа 6. Данные демонстрационные.</footer>
+</body>
+</html>

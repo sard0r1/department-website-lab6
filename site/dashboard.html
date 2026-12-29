@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard проекта «Сайт кафедры»</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <header class="site band">
+    <a class="logo" href="index.html">Кафедра КН и ИИ</a>
+    <nav aria-label="Разделы"><a href="index.html">Сайт</a><a href="dashboard.html" aria-current="page">Dashboard</a></nav>
+  </header>
+  <main>
+    <section class="band head">
+      <h1>Проект отстаёт на 10 % и тратит больше плана</h1>
+      <p id="period">Загрузка данных…</p>
+      <dl class="kpis" id="kpis"></dl>
+    </section>
+    <section class="band charts">
+      <figure><figcaption><h2>PV, EV и AC</h2><p>Накопленная стоимость, млн сум</p></figcaption><div id="evm"></div></figure>
+      <figure><figcaption><h2>Sprint Burndown</h2><p>Остаток Story Points по рабочим дням спринта 4</p></figcaption><div id="burndown"></div></figure>
+      <figure><figcaption><h2>Velocity</h2><p>Запланировано и завершено, Story Points</p></figcaption><div id="velocity"></div></figure>
+      <figure><figcaption><h2>Задачи по статусам</h2><p>Число задач в проекте</p></figcaption><div id="status"></div></figure>
+    </section>
+    <section class="band tint">
+      <h2>Управленческий вывод</h2>
+      <dl class="decision">
+        <div><dt>Где отклонение</dt><dd>Раздел новостей: по плану готов полностью, принято 75 %, при этом затраты уже 18 из 20 млн сум.</dd></div>
+        <div><dt>Почему</dt><dd>Работа начата, но не доведена до DoD. В проекте одновременно открыто 6 задач, а средний lead time (4,6 дня) заметно больше cycle time (2,75 дня): задачи ждут.</dd></div>
+        <div><dt>Что делаем</dt><dd>Делим оставшийся объём новостей на обязательный и дополнительный, ограничиваем WIP тремя задачами и не начинаем новый PR, пока не принят текущий. Ответственный: Product Owner.</dd></div>
+        <div><dt>Как проверим</dt><dd>На 30-й день проекта: SPI не ниже 0,95 и CPI не ниже 0,97. По потоку: медиана cycle time не выше 2,5 дня.</dd></div>
+      </dl>
+    </section>
+    <section class="band">
+      <h2>Все показатели</h2>
+      <div class="tables" id="tables"></div>
+      <p class="src">Исходные данные: <a href="data/metrics.json">metrics.json</a>. Те же формулы проверяются автотестами в CI.</p>
+    </section>
+  </main>
+  <footer class="band">Данные условные, взяты из методических указаний к лабораторной работе 6.</footer>
+  <div id="tip" role="status" hidden></div>
+  <script src="dashboard.js"></script>
+</body>
+</html>
