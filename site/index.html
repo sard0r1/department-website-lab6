@@ -13,6 +13,7 @@
   <header class="site band">
     <a class="logo" href="index.html">Кафедра КН и ИИ</a>
     <nav aria-label="Разделы">
+      <a href="#news">Новости</a>
       <a href="#programs">Направления</a>
       <a href="#process">Проекты</a>
       <a href="#contacts">Контакты</a>
@@ -41,6 +42,39 @@
         </g>
         <text x="325" y="384" fill="#e6f5c8" font-size="21" font-weight="600" text-anchor="middle">main</text>
       </svg>
+    </section>
+
+    <section class="band" id="news" aria-labelledby="news-title">
+      <h2 id="news-title">Новости кафедры</h2>
+      <div class="filter" role="group" aria-label="Категория новостей" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">Все</button>
+        <button type="button" data-filter="seminar" aria-pressed="false">Семинары</button>
+        <button type="button" data-filter="lab" aria-pressed="false">Лаборатория</button>
+        <button type="button" data-filter="contest" aria-pressed="false">Конкурсы</button>
+      </div>
+      <div class="news-list">
+        <article data-category="seminar">
+          <p class="meta"><time datetime="2026-12-10">10 декабря 2026</time> <span>Семинар</span></p>
+          <h3>Студенческий семинар</h3>
+          <p>Обсуждение проектов по искусственному интеллекту. Приглашаются студенты всех курсов.</p>
+        </article>
+        <article data-category="lab">
+          <p class="meta"><time datetime="2026-12-08">8 декабря 2026</time> <span>Лаборатория</span></p>
+          <h3>Новая лаборатория</h3>
+          <p>Открыта учебная лаборатория анализа данных: рабочие места и доступ к наборам данных.</p>
+        </article>
+        <article data-category="contest">
+          <p class="meta"><time datetime="2026-12-05">5 декабря 2026</time> <span>Конкурс</span></p>
+          <h3>Конкурс проектов</h3>
+          <p>Начат приём заявок на конкурс студенческих веб-приложений.</p>
+        </article>
+        <article data-category="seminar">
+          <p class="meta"><time datetime="2026-12-03">3 декабря 2026</time> <span>Семинар</span></p>
+          <h3>Git и командная разработка</h3>
+          <p>Практическое занятие: ветки, Pull Request и Code Review на живом проекте.</p>
+        </article>
+      </div>
+      <p class="count" role="status"></p>
     </section>
 
     <section class="band" id="programs" aria-labelledby="programs-title">
@@ -73,5 +107,6 @@
   </main>
 
   <footer class="band">Учебный проект по дисциплине «Управление проектами», лабораторная работа 6. Данные демонстрационные.</footer>
+  <script src="news.js"></script>
 </body>
 </html>
